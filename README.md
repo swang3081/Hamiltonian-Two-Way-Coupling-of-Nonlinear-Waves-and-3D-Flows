@@ -93,14 +93,6 @@ python exec/hos_convergence_test.py
 python exec/plot_hos_convergence.py
 ```
 
-## Rendering (optional)
-
-Simulations export surface meshes (`.ply`) and NanoVDB volumes (`.nvdb`) via `expio.py`. To convert `.nvdb` to `.vdb` for DCC tools, build [VDBTool](https://github.com/wrc042/VDBTool) and run:
-
-```bash
-python scripts/vdb_convert.py exps/<experiment-name>
-```
-
 ## Citation
 
 ```bibtex
