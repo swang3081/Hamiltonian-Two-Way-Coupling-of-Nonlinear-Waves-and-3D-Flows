@@ -1,0 +1,17 @@
+__pycache__/
+__wpcache__/
+.vscode/
+exps/
+*.zip
+*.mp4
+*.hip
+*.hipnc
+*.png
+!assets/pool/mask.png
+*.jpg
+*.exr
+*.pdf
+*.nvdb
+*.vdb
+*.ply
+thirdparty/

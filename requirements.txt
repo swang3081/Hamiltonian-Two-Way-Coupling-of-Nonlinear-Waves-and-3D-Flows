@@ -1,0 +1,10 @@
+warp-lang==1.10.0
+torch==2.8.0
+numpy
+scipy
+matplotlib
+scikit-image
+trimesh
+open3d
+plyfile
+Pillow
