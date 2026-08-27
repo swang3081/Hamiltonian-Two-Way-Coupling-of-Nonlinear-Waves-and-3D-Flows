@@ -99,9 +99,14 @@ python exec/plot_hos_convergence.py
 
 ```bibtex
 @article{wang2026hamiltonian,
-  title   = {Hamiltonian Two-Way Coupling of Nonlinear Waves and 3D Flows},
-  author  = {Wang, Sinan and Wang, Ruicheng and Zhang, Taiyuan and Feng, Fan and He, Jinjin and Sun, Yuchen and Li, Zhiqi and Zhu, Bo},
-  journal = {ACM Transactions on Graphics (SIGGRAPH Asia)},
-  year    = {2026},
+title={Hamiltonian Two-Way Coupling of Nonlinear Waves and 3D Flows},
+author={Wang, Sinan and Wang, Ruicheng and Zhang, Taiyuan and Feng, Fan and He, Jinjin and Sun, Yuchen and Li, Zhiqi and Zhu, Bo},
+journal={ACM Transactions on Graphics (TOG)},
+volume={45},
+number={6},
+pages={1--20},
+year={2026},
+publisher={ACM New York, NY, USA},
+doi={10.1145/3842540}
 }
 ```
