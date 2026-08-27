@@ -6,6 +6,8 @@
 
 [**Project Website**](https://hamwave.sinanw.com/) | [**Video**](https://youtu.be/4OmikmRc6VI)
 
+![Teaser](images/teaser.png)
+
 This repository contains the reference implementation of the paper: a Hamiltonian framework that two-way couples a nonlinear spectral wave solver (high-order spectral / Zakharov formulation) with a 3D incompressible free-surface flow solver, enabling large-scale nonlinear ocean waves to interact with local 3D dynamics such as rigid bodies and splashes.
 
 ## Requirements
@@ -17,13 +19,13 @@ This repository contains the reference implementation of the paper: a Hamiltonia
 pip install -r requirements.txt
 ```
 
-### AMGPCG3DWarp (pressure solver)
+### AMGPCG_Pybind (pressure solver)
 
-The 3D fluid solver uses [AMGPCG3DWarp](https://github.com/wrc042/AMGPCG3DWarp), an AMG-preconditioned CG solver with Warp bindings:
+The 3D fluid solver uses [AMGPCG_Pybind](https://github.com/wrc042/AMGPCG_Pybind), an AMG-preconditioned CG solver with Warp bindings:
 
 ```bash
-git clone https://github.com/wrc042/AMGPCG3DWarp.git
-cd AMGPCG3DWarp
+git clone https://github.com/wrc042/AMGPCG_Pybind.git
+cd AMGPCG_Pybind
 pip install --no-build-isolation .
 ```
 
@@ -48,17 +50,17 @@ All scripts are run from the repository root. Outputs (meshes, volumes, logs) ar
 ### Main scenes (our method)
 
 ```bash
-python exec/demo_balldrop_couple_nonlinear.py --relaxation
-python exec/demo_single_boat_couple_nonlinear.py --relaxation
-python exec/demo_two_boat_couple_nonlinear.py --relaxation
-python exec/demo_battleship_couple_nonlinear.py --relaxation
-python exec/demo_submarine_couple_nonlinear.py --relaxation
-python exec/demo_seaplane_couple.py --relaxation
-python exec/demo_pool_nonlinear.py --relaxation
+python exec/demo_balldrop_couple_nonlinear.py --relaxation --epsilon 0.8      # Crown Splash
+python exec/demo_single_boat_couple_nonlinear.py --relaxation --epsilon 1.0   # Single Boat
+python exec/demo_two_boat_couple_nonlinear.py --relaxation --epsilon 1.0      # Two Chasing Boats
+python exec/demo_battleship_couple_nonlinear.py --relaxation --epsilon 0.2    # Battleship
+python exec/demo_submarine_couple_nonlinear.py --relaxation --epsilon 0.3     # Submarine
+python exec/demo_seaplane_couple.py --relaxation --epsilon 1.0                # Seaplane
+python exec/demo_pool_nonlinear.py --relaxation --epsilon 0.2                 # Pond
 python exec/demo_wave_nonlinear.py
 ```
 
-Common options: `-c <case>` selects the resolution/configuration case defined at the top of each script, `--epsilon <0..1>` scales the wave nonlinearity (0 = linear), `--relaxation` enables the coupling relaxation zone (`--sigma_max` sets its strength).
+Common options: `-c <case>` selects the resolution/configuration case defined at the top of each script, `--epsilon <0..1>` scales the wave nonlinearity (0 = linear), `--relaxation` enables the coupling relaxation zone (`--sigma_max` sets its strength). The `--epsilon` values above are the per-scene settings used in the paper (also the scripts' defaults).
 
 ### Ablations and baselines
 

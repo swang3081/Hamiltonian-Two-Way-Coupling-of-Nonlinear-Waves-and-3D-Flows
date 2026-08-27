@@ -350,7 +350,7 @@ if __name__ == "__main__":
                              "integrating-factor Adams-Bashforth-2), 'ifeuler' "
                              "(first-order exponential Euler), or 'rk4'")
     parser.add_argument("--cosine_bld", action="store_true", help="use cosine blending instead of linear blending")
-    parser.add_argument("--epsilon", type=float, default=1.0, help="nonlinear strength (0=linear, 1=full nonlinear)")
+    parser.add_argument("--epsilon", type=float, default=0.8, help="nonlinear strength (0=linear, 1=full nonlinear)")
     parser.add_argument("--relaxation", action="store_true",
                         help="use relaxation zone coupling instead of legacy blending")
     parser.add_argument("--hybrid_relax_blend", action="store_true",

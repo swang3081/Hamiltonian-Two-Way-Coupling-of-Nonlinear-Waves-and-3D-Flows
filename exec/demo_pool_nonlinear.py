@@ -474,7 +474,7 @@ if __name__ == "__main__":
     parser.add_argument("-c", type=int, default=0, help="case")
     parser.add_argument("--cosine_bld", action="store_true",
                         help="use cosine blending instead of linear blending")
-    parser.add_argument("--epsilon", type=float, default=1.0,
+    parser.add_argument("--epsilon", type=float, default=0.2,
                         help="nonlinear strength (0=linear, 1=full nonlinear)")
     parser.add_argument("--relaxation", action="store_true",
                         help="use relaxation zone coupling instead of legacy blending")

@@ -2,7 +2,7 @@ import warp as wp
 
 from sim.fluid3d import *
 from sim.common import *
-from amgpcg3d.warp import AMGPCG3DWarp
+from amgpcg_pybind.warp import AMGPCGWarp
 
 
 @wp.kernel
@@ -337,7 +337,7 @@ class Project3DV1:
         self._zero_out = zero_out
         self._separate_bc = seperate_bc
 
-        self._solver = AMGPCG3DWarp(res, trim_info=True, verbose=True)
+        self._solver = AMGPCGWarp(res, trim_info=True, verbose=True)
 
     def set_flip(self, narrow_band=False):
         self._ghost = True
