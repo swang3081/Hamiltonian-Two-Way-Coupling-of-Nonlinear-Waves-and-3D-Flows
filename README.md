@@ -40,7 +40,7 @@ sim/        Solver library
             - couple_solver.py              Linear-wave coupling (epsilon = 0 baseline)
 exec/       Demo scenes, ablations, and validation scripts
 assets/     Meshes and cached SDFs used by the demos
-scripts/    Utilities (e.g. .nvdb -> .vdb conversion for rendering)
+scripts/    Utilities
 ```
 
 ## Running the Demos
