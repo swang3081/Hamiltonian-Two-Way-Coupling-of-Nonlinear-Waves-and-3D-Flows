@@ -1,4 +1,4 @@
-# Hamiltonian Two-Way Coupling of Nonlinear Waves and 3D Flows
+# [TOG (SIGGRAPH Asia 2026)] Hamiltonian Two-Way Coupling of Nonlinear Waves and 3D Flows
 
 **Sinan Wang**\*, **Ruicheng Wang**\*, **Taiyuan Zhang**, **Fan Feng**, **Jinjin He**, **Yuchen Sun**, **Zhiqi Li**, and **Bo Zhu** (\*: co-first author)
 
