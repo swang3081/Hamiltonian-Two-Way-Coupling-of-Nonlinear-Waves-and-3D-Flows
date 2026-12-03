@@ -2,7 +2,7 @@
 
 **Sinan Wang**\*, **Ruicheng Wang**\*, **Taiyuan Zhang**, **Fan Feng**, **Jinjin He**, **Yuchen Sun**, **Zhiqi Li**, and **Bo Zhu** (\*: co-first author)
 
-*ACM Transactions on Graphics (To appear, SIGGRAPH Asia 2026)*
+*ACM Transactions on Graphics (SIGGRAPH Asia 2026)*
 
 [**Project Website**](https://hamwave.sinanw.com/) | [**Paper**](https://arxiv.org/pdf/2608.25203) | [**Video**](https://youtu.be/4OmikmRc6VI)
 
